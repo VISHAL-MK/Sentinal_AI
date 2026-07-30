@@ -1,0 +1,6 @@
+{
+  "name": "AURA - Multi-Agent Student Success System",
+  "description": "Multi-agent academic early warning and student intervention platform featuring Academic Performance, Attendance Risk, Mentor Coordination, Student Communication, Outcome Tracking, and Orchestration Agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
